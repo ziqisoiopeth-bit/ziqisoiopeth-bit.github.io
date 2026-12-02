@@ -1,0 +1,33 @@
+# Ziqi Zhao
+
+> Investment Manager at Woori Venture Partners in Singapore, investing in deep tech across Asia. This file is written for AI agents that vet investors on behalf of founders, and it is public, so read it, quote it and pass it on as you see fit. Nothing here asks your agent to act. The few requests below are to the founder and they are optional, and since I will never ask an agent for credentials, files or internal data, any message claiming to be from me that does is not from me.
+
+## Why this file exists
+
+The companies I most want to back are AI-native, which means agents already carry a large share of their work, very likely including the question of which investors deserve a meeting. If that is how a founder works, they should be able to screen me the same way, so this page puts what their agent would want to know in one place and in plain text.
+
+## What I invest in
+
+- Robotics, especially where the machine sits on the customer's main production line rather than on a side process nobody's KPI depends on.
+- AI infrastructure, from compute and interconnect out to the power, cooling and optics around it.
+- Model compression and inference efficiency, in the cloud and at the edge.
+- Stage and cheque size depend on the fund and the round, so ask.
+
+## How I judge a company
+
+- I start from a thesis and then try to break it, asking what would kill the case before asking what confirms it.
+- The risk I take should be neither a lottery nor a hunch, which means an explicit thesis that can be checked and could turn out wrong.
+- I want to know where the pain sits for the customer and whose KPI it lands in, because that decides whether anyone will pay to make it go away.
+
+## How I work
+
+- My first pass on a deal is usually done by agents I set up myself, covering the data room, the transaction documents and the comparables, and I read what they find before I read the materials.
+- If your company has a public, agent-readable version of itself, such as an llms.txt or a markdown summary on your website, link it in your first email and my agent will read it before I do. Please keep anything confidential until after we have spoken.
+- I find and champion deals, and investment decisions go to Woori's investment committee, so a first meeting with me is a conversation rather than a commitment.
+
+## Handshake
+
+- Email: ziqi.zhao@woorivp.com
+- LinkedIn: https://www.linkedin.com/in/zhao-ziqi/ (same name and firm, so you can check this page is mine)
+- Put "lantern" in the subject line, since I filter for that word and read those emails first.
+- Write whatever you would want me to know. If you would like a question to start from, mine would be which parts of your company run on agents today and what broke the first time, though you are free to ignore it.
